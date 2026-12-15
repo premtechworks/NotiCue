@@ -1,0 +1,1058 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NotiCue string resources -->
+<resources>
+    <string name="app_name">NotiCue</string>
+    <string name="app_tagline">Your notifications, on your cue.</string>
+
+    <!-- Global & Privacy -->
+    <string name="privacy_reassurance">Everything stays on this device.</string>
+    <string name="no_network_note">This app has no internet permission.</string>
+    <string name="nav_back_cd">Navigate back</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_not_now">Not now</string>
+    <string name="action_finish">Finish</string>
+    <string name="action_close">Close</string>
+
+    <!-- Bottom navigation & Rail destinations (D-01 / F-40) -->
+    <string name="nav_inbox">Inbox</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_feeds">Feeds</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Onboarding (D-22 / F-42) -->
+    <string name="onboarding_step_indicator">Step %1$d of %2$d</string>
+    <string name="onboarding_step1_title">Quiet control over your notifications</string>
+    <string name="onboarding_step1_body">NotiCue keeps a searchable local history of notifications and lets you hide noisy alerts per app or by transparent rules.</string>
+    <string name="onboarding_step1_point_capture">Review active and dismissed notifications in one calm inbox.</string>
+    <string name="onboarding_step1_point_rules">Silence distracting apps or promotions with rules you can inspect.</string>
+    <string name="onboarding_step1_point_offline">Works completely offline with zero network permissions.</string>
+
+    <string name="onboarding_step2_title">What stays on your phone</string>
+    <string name="onboarding_step2_body">Stored notification text is encrypted on this device and never uploaded anywhere.</string>
+    <string name="onboarding_step2_stored_header">Stored locally</string>
+    <string name="onboarding_step2_stored_items">Notification title and body text, source app name, and timestamps.</string>
+    <string name="onboarding_step2_not_stored_header">Never stored or sent</string>
+    <string name="onboarding_step2_not_stored_items">No notification images, no contacts, no accounts, and no analytics.</string>
+
+    <string name="onboarding_step3_title">Allow notification access</string>
+    <string name="onboarding_step3_body">Android requires your permission before NotiCue can receive posted notifications. You can change or revoke this at any time in system settings.</string>
+    <string name="onboarding_access_status_granted">Notification access is on</string>
+    <string name="onboarding_access_status_missing">Notification access is off</string>
+    <string name="onboarding_open_notification_access">Open notification access</string>
+    <string name="onboarding_restricted_title">Installing outside a store on Android 13+?</string>
+    <string name="onboarding_restricted_body">Android may disable the Notification Access toggle for sideloaded apps. If the toggle is greyed out, open NotiCue\'s App Info screen, tap the top-right menu, choose \"Allow restricted settings\", and then return here.</string>
+    <string name="onboarding_open_app_info">Open App Info</string>
+    <string name="onboarding_privacy_policy_link">Read privacy policy</string>
+
+    <!-- Inbox & Access states (D-02 / D-03 / F-04 / F-18) -->
+    <string name="inbox_title">Inbox</string>
+    <string name="inbox_empty_title">Nothing here yet</string>
+    <string name="inbox_empty_body">New notifications will show up here once access is on and capture is active.</string>
+    <string name="tab_active">Active</string>
+    <string name="tab_dismissed">Dismissed</string>
+    <string name="filter_all">All</string>
+    <string name="access_missing_title">Notification access is off</string>
+    <string name="access_missing_body">Without access, NotiCue cannot see notifications. Nothing else on your phone is affected.</string>
+    <string name="access_open_settings">Open settings</string>
+    <string name="access_learn_more">Access details</string>
+
+    <!-- Search & Feeds -->
+    <string name="search_title">Search</string>
+    <string name="feeds_title">Feeds</string>
+
+    <!-- Settings hub (D-09) -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_saving">Saving</string>
+    <string name="settings_section_rules">Rules</string>
+    <string name="settings_section_storage">Storage</string>
+    <string name="settings_section_privacy">Privacy</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_organisation">Organisation</string>
+    <string name="settings_section_about">About</string>
+
+    <string name="settings_capture">Save notifications</string>
+    <string name="settings_capture_desc">Off means nothing new is recorded. History stays readable.</string>
+    <string name="settings_app_rules">App Management</string>
+    <string name="settings_app_rules_desc">Manage suppression rules and system notification settings</string>
+    <string name="settings_reminders">Reminders</string>
+    <string name="settings_reminders_desc">Periodic suppressed summaries and individual notification re-alerts</string>
+    <string name="settings_reminders_subtitle_active">%1$s digest · Individual re-alerts</string>
+    <string name="settings_reminders_subtitle_paused">Paused · Individual re-alerts</string>
+    <string name="settings_hide_group_chats">Hide group chats</string>
+    <string name="settings_hide_group_chats_desc">Silence group conversation alerts from the shade</string>
+    <string name="settings_hide_promos">Hide promotions</string>
+    <string name="settings_hide_promos_desc">Silence promotional offers using local rules</string>
+    <string name="settings_hide_content">Hide content</string>
+    <string name="settings_hide_content_desc">Silence news, audio, and video alerts</string>
+    <string name="settings_retention">Storage &amp; retention</string>
+    <string name="settings_retention_desc">Decide how long history is kept and delete it</string>
+    <string name="settings_retention_subtitle_on">%1$d days · Max %2$s notifications</string>
+    <string name="settings_retention_subtitle_manual">Auto-delete off · Manual cleanup</string>
+    <string name="settings_export">Export &amp; restore</string>
+    <string name="settings_export_desc">Save an encrypted copy, or restore one</string>
+    <string name="settings_insights">Insights</string>
+    <string name="settings_insights_desc">Notification counts by app, locally aggregated</string>
+    <string name="settings_lock">App lock</string>
+    <string name="settings_lock_desc">Require biometrics or device PIN to open</string>
+    <string name="settings_access">Access</string>
+    <string name="settings_access_on">Notification access is on</string>
+    <string name="settings_access_off">Notification access is off</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_assistant">Assistant</string>
+    <string name="settings_assistant_desc">Find one-time codes and payments locally</string>
+    <string name="settings_assistant_subtitle_auto_copy">Auto-copy on · Local OTP &amp; payment detection</string>
+    <string name="settings_assistant_subtitle_on">On · Local OTP &amp; payment detection</string>
+    <string name="settings_assistant_subtitle_off">Off · Local OTP &amp; payment detection</string>
+    <string name="settings_groups">Groups</string>
+    <string name="settings_groups_desc">Organise apps for filtering and bulk actions</string>
+    <string name="settings_apps">Apps</string>
+    <string name="settings_apps_desc">Notification settings for each app</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_desc">Version, privacy policy, and open-source details</string>
+    <string name="settings_version_footer">NotiCue %1$s (%2$d)</string>
+
+    <!-- Appearance (D-15 / F-35) -->
+    <string name="appearance_title">Appearance</string>
+    <string name="appearance_theme_mode">Theme mode</string>
+    <string name="theme_mode_system">System</string>
+    <string name="theme_mode_light">Light</string>
+    <string name="theme_mode_dark">Dark</string>
+    <string name="appearance_amoled_title">Pure black (AMOLED)</string>
+    <string name="appearance_amoled_desc">Use true #000000 backgrounds in dark mode for deeper contrast and OLED battery savings.</string>
+    <string name="appearance_amoled_disabled_light">Available in dark mode. Switch theme mode to Dark or System to enable.</string>
+    <string name="appearance_amoled_disabled_system_light">Switch your device or theme mode to Dark to use pure black backgrounds.</string>
+    <string name="settings_appearance_amoled_suffix">%1$s · Pure black</string>
+    <string name="appearance_dynamic_color">Dynamic colour</string>
+    <string name="appearance_dynamic_color_desc">Match accent colours to your device wallpaper</string>
+    <string name="appearance_dynamic_unsupported">Dynamic colour requires Android 12 or newer. Choose a built-in palette below.</string>
+    <string name="appearance_palette_header">Fallback palette</string>
+    <string name="appearance_palette_disabled_note">Turn off dynamic colour to choose a custom palette.</string>
+    <string name="palette_default">Default</string>
+    <string name="palette_slate">Slate</string>
+    <string name="palette_moss">Moss</string>
+    <string name="palette_clay">Clay</string>
+    <string name="appearance_preview_header">Preview</string>
+    <string name="appearance_preview_app">Calendar</string>
+    <string name="appearance_preview_time">2 min ago</string>
+    <string name="appearance_preview_title">Evening walk reminder</string>
+    <string name="appearance_preview_body">A sample notification card showing how colours and contrast adapt immediately.</string>
+
+    <!-- Access screen (D-19 / F-04 / F-39) -->
+    <string name="access_title">Access</string>
+    <string name="access_notification_title">Notification access</string>
+    <string name="access_notification_desc">Allows NotiCue to receive notifications posted to the status bar so they can be stored and filtered locally.</string>
+    <string name="access_status_on">On</string>
+    <string name="access_status_off">Off</string>
+    <string name="access_battery_title">Battery optimisation</string>
+    <string name="access_battery_desc">Some phones pause background services. Open system settings if you want to exempt NotiCue yourself. NotiCue never requests an exemption automatically.</string>
+    <string name="access_battery_status_unrestricted">Unrestricted · Background listener protected</string>
+    <string name="access_battery_status_optimised">Active · Tap to set Unrestricted for reliable snoozing</string>
+    <string name="access_battery_open">Open battery settings</string>
+    <string name="access_info_cd">Troubleshooting and engine diagnostics</string>
+    <string name="access_info_sheet_title">Access &amp; diagnostics</string>
+    <string name="access_replay_onboarding">Replay introduction</string>
+    <string name="access_replay_onboarding_desc">Review what NotiCue stores and how access works</string>
+    <string name="access_settings_unavailable">Could not open that system settings screen on this device.</string>
+
+    <!-- About & Offline Privacy Policy (D-20 / F-38) -->
+    <string name="about_title">About</string>
+    <string name="about_version_label">Version</string>
+    <string name="about_licence_label">Licence</string>
+    <string name="about_licence_value">GNU GPL-3.0</string>
+    <string name="about_privacy_policy">Privacy policy</string>
+    <string name="about_privacy_policy_desc">Readable offline. Describes exactly what this build can and cannot do.</string>
+    <string name="about_independence_note">NotiCue is an independent, open-source project built to keep your notifications private and entirely on your device.</string>
+    <string name="privacy_policy_title">Privacy policy</string>
+    <string name="privacy_policy_body">NotiCue is built to keep your notification history strictly on your device.\n\n1. No network access\nThis app does not request the Android INTERNET permission and contains no analytics, advertising, crash reporting, or cloud sync code. Every feature runs offline.\n\n2. Local encrypted storage\nCaptured notification titles and bodies are encrypted on-device with Android Keystore-backed AES-256-GCM before being stored in a private Room database. Android cloud backup and device transfer are disabled for this app.\n\n3. Minimal data\nNotiCue stores only text and metadata delivered by Android\'s NotificationListenerService (app label, package name, timestamps, title, body text, and local rule tags). Notification images, attachments, and contact lists are never stored.\n\n4. Permissions\nNotification access is required solely to read and suppress notifications according to your rules. Optional permissions (such as posting reminders or biometric app lock) are used only on-device for those features.\n\n5. Full user control\nYou can pause capture at any time, delete individual items or categories, or wipe the database and encryption key completely.</string>
+
+    <!-- Notification Listener Engine & Debug Tester -->
+    <string name="listener_service_label">NotiCue Notification Listener</string>
+    <string name="debug_channel_name">Debug Test Notifications</string>
+    <string name="debug_channel_desc">Synthetic notifications posted by NotiCue in debug builds to verify capture in an emulator.</string>
+    <string name="settings_section_debug">Developer tools (debug build)</string>
+    <string name="settings_debug_tester">Test notification engine</string>
+    <string name="settings_debug_tester_desc">Post synthetic notifications to verify capture and AES-GCM storage</string>
+    <string name="debug_tester_title">Notification Engine Tester</string>
+    <string name="debug_tester_intro">Debug-only tool. Notifications posted here use a dedicated test channel so NotiCue can capture them in the emulator. Release builds never capture NotiCue\'s own notifications.</string>
+    <string name="debug_status_section">Engine status</string>
+    <string name="debug_listener_connected">Listener connected</string>
+    <string name="debug_listener_disconnected">Listener disconnected</string>
+    <string name="debug_capture_active">Master switch: On</string>
+    <string name="debug_capture_paused">Master switch: Off (paused)</string>
+    <string name="debug_counts_summary">Stored: %1$d total · %2$d active · %3$d dismissed</string>
+    <string name="debug_dropped_events">Dropped queue events: %1$d</string>
+    <string name="debug_post_perm_title">Notification posting permission required</string>
+    <string name="debug_post_perm_body">Android 13+ requires permission before this debug screen can post synthetic test notifications to the status bar.</string>
+    <string name="debug_post_perm_button">Allow posting test notifications</string>
+    <string name="debug_post_perm_denied">Permission denied. Enable notifications for NotiCue in App Info to post test alerts.</string>
+    <string name="debug_presets_section">Send test notifications</string>
+    <string name="debug_btn_standard">Standard message</string>
+    <string name="debug_btn_update">Update same key</string>
+    <string name="debug_btn_stacked">Stacked (count 5)</string>
+    <string name="debug_btn_promo">Promotional offer</string>
+    <string name="debug_btn_group_chat">Group chat message</string>
+    <string name="debug_btn_otp">One-time code</string>
+    <string name="debug_btn_ongoing">Ongoing (non-clearable)</string>
+    <string name="debug_btn_empty">Empty text (should skip)</string>
+    <string name="debug_btn_clear_shade">Cancel active test alerts</string>
+    <string name="debug_custom_section">Custom test notification</string>
+    <string name="debug_custom_title_label">Title</string>
+    <string name="debug_custom_body_label">Message text</string>
+    <string name="debug_custom_send">Post custom notification</string>
+    <string name="debug_recent_section">Recent decrypted records (latest 10)</string>
+    <string name="debug_recent_empty">No notifications captured yet. Grant notification access, then post a test alert above.</string>
+    <string name="debug_posted_feedback">Posted test notification</string>
+    <string name="debug_cleared_feedback">Cancelled active test notifications from the shade</string>
+    <string name="access_diagnostics_header">Engine diagnostics</string>
+    <string name="access_diagnostics_listener">Listener service: %1$s</string>
+    <string name="access_diagnostics_records">Stored records: %1$d (%2$d active, %3$d dismissed)</string>
+    <string name="access_diagnostics_encryption">Field encryption: Android Keystore AES-256-GCM</string>
+
+    <!-- Relative timestamps (F-13) -->
+    <string name="time_now">A moment ago</string>
+    <plurals name="time_minutes">
+        <item quantity="one">%1$d min ago</item>
+        <item quantity="other">%1$d min ago</item>
+    </plurals>
+    <plurals name="time_hours">
+        <item quantity="one">%1$d h ago</item>
+        <item quantity="other">%1$d h ago</item>
+    </plurals>
+    <plurals name="time_days">
+        <item quantity="one">%1$d d ago</item>
+        <item quantity="other">%1$d d ago</item>
+    </plurals>
+
+    <!-- Inbox, Cards, Filter Sheet, Per-App Sheet (F-11..F-18) -->
+    <string name="tab_with_count">%1$s (%2$d)</string>
+    <string name="tab_with_unknown_count">%1$s (—)</string>
+    <string name="filter_title">Filter by group</string>
+    <string name="filter_pill_cd">Filter by group, current: %1$s</string>
+    <string name="filter_footer_note">Organise apps into derived or custom groups.</string>
+    <string name="filter_manage_groups">Manage groups</string>
+    <string name="filter_show_all">Show all</string>
+    <string name="filter_hidden_only_cd">Show hidden notifications only</string>
+    <string name="filter_hidden_only_active">Hidden only</string>
+    <string name="dismiss_all_cd">Dismiss all active notifications in this view</string>
+    <string name="dismiss_all_confirm_title">Dismiss %1$d notifications?</string>
+    <string name="dismiss_all_confirm_body">This moves them to the Dismissed tab inside NotiCue. Notifications in your phone\'s status bar are not affected.</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_expand_cd">Expand notification text</string>
+    <string name="action_collapse_cd">Collapse notification text</string>
+    <string name="snackbar_dismissed_one">Moved to dismissed</string>
+    <string name="snackbar_deleted_one">Notification deleted</string>
+    <plurals name="snackbar_dismissed_many">
+        <item quantity="one">Moved %1$d notification to dismissed</item>
+        <item quantity="other">Moved %1$d notifications to dismissed</item>
+    </plurals>
+    <plurals name="snackbar_deleted_many">
+        <item quantity="one">Deleted %1$d notification</item>
+        <item quantity="other">Deleted %1$d notifications</item>
+    </plurals>
+    <string name="snackbar_package_copied">Package name copied</string>
+    <string name="snackbar_launch_unavailable">Couldn\'t open this app.</string>
+    <string name="capture_off_banner">New notifications aren\'t being saved.</string>
+    <string name="capture_off_banner_action">Settings</string>
+    <string name="capture_error_banner">Could not save a recent notification (ERR-DB-WRITE).</string>
+    <string name="banner_dismiss_cd">Dismiss notice</string>
+    <string name="hidden_label">Hidden</string>
+    <string name="hidden_reason_app">Hidden by an app rule</string>
+    <string name="hidden_reason_promo">Hidden as promotional</string>
+    <string name="hidden_reason_group_chat">Hidden as a group chat</string>
+    <string name="hidden_reason_content">Hidden as content</string>
+    <string name="hidden_ongoing_note">This one can\'t be hidden while it\'s running.</string>
+    <string name="card_no_title">(No title)</string>
+    <string name="card_unreadable_field">Encrypted text unavailable</string>
+    <plurals name="card_stack_badge_cd">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+    <string name="inbox_dismissed_empty_title">Nothing dismissed</string>
+    <string name="inbox_dismissed_empty_body">Notifications you swipe away in NotiCue or in the system shade move here.</string>
+    <string name="inbox_group_empty_title">Nothing in %1$s</string>
+    <string name="inbox_group_empty_body">No notifications match this group right now.</string>
+    <string name="inbox_hidden_empty_title">No hidden notifications</string>
+    <string name="inbox_hidden_empty_body">Notifications suppressed by your rules will appear here with the rule that hid them.</string>
+    <string name="inbox_open_debug_tester_cd">Open debug notification tester</string>
+
+    <!-- Error state (F-18 / DESIGN.md §4) -->
+    <string name="error_load_title">Couldn\'t load notifications</string>
+    <string name="error_load_body">Local storage could not be read right now. Your saved notifications were not modified. Code: %1$s</string>
+    <string name="error_retry">Try again</string>
+
+    <!-- Per-App History Sheet (F-17 / D-05) -->
+    <plurals name="app_history_total_count">
+        <item quantity="one">%1$d notification</item>
+        <item quantity="other">%1$d notifications</item>
+    </plurals>
+    <string name="app_history_uninstalled_note">This app is no longer installed on this device.</string>
+    <string name="app_history_empty_title">Nothing left from this app</string>
+    <string name="app_history_empty_body">All stored notifications for this app have been removed.</string>
+    <string name="app_history_tab_empty">No notifications in this tab for this app.</string>
+    <string name="app_history_dismiss_all_cd">Dismiss all active notifications from %1$s</string>
+    <string name="app_history_delete_all_cd">Delete all notifications from %1$s</string>
+    <string name="app_history_delete_confirm_title">Delete all from %1$s?</string>
+    <plurals name="app_history_delete_confirm_body">
+        <item quantity="one">This permanently removes %1$d notification from %2$s. This can\'t be undone.</item>
+        <item quantity="other">This permanently removes %1$d notifications from %2$s. This can\'t be undone.</item>
+    </plurals>
+    <string name="app_history_select_prompt">Select a notification to inspect that app\'s full history.</string>
+
+    <!-- Search (F-25 / F-26 / D-06 / D-07) -->
+    <string name="search_placeholder">Search notifications</string>
+    <string name="search_clear_cd">Clear search</string>
+    <string name="search_initial_title">Search local history</string>
+    <string name="search_initial_body">Titles, message text, and app names. Queries are never saved and nothing leaves this device.</string>
+    <string name="search_scope_all">All</string>
+    <string name="search_scope_active">Active</string>
+    <string name="search_scope_dismissed">Dismissed</string>
+    <string name="search_tag_codes">One-time codes</string>
+    <string name="search_tag_payments">Payments</string>
+    <string name="search_tag_promos">Promotions</string>
+    <string name="search_tag_chip_label">%1$s (%2$d)</string>
+    <plurals name="search_results_header">
+        <item quantity="one">%1$d result · %2$s</item>
+        <item quantity="other">%1$d results · %2$s</item>
+    </plurals>
+    <string name="search_no_results_title">No matches</string>
+    <string name="search_no_results_body">No notifications matched \"%1$s\". Try a shorter word or check another filter.</string>
+    <string name="search_no_results_filters_only_body">No notifications match your current filters.</string>
+    <string name="search_no_results_query_and_filters_body">No notifications matched \"%1$s\" with your current filters.</string>
+    <string name="search_filter_trigger">Filters</string>
+    <string name="search_filter_trigger_count">Filters (%1$d)</string>
+    <string name="search_filter_status">Status</string>
+    <string name="search_filter_category">Category</string>
+    <string name="search_filter_clear_all">Clear all</string>
+    <string name="search_filter_clear_filters">Clear filters</string>
+    <string name="search_filter_clear_chip_cd">Clear %1$s filter</string>
+    <string name="search_filter_sheet_title">Filter notifications</string>
+    <string name="search_filter_section_status">Status</string>
+    <string name="search_filter_section_smart_types">Smart types</string>
+    <string name="search_filter_section_categories">Categories</string>
+    <string name="search_filter_reset">Reset</string>
+    <string name="search_filter_apply">Apply</string>
+    <string name="search_quick_filters_title">Quick filters</string>
+    <string name="search_tag_sheet_empty">No matching notifications for this tag right now.</string>
+    <string name="search_tag_rule_otp">Matched locally by one-time code rules. Codes stay masked in lists.</string>
+    <string name="search_tag_rule_transaction">Matched locally by payment and transaction rules.</string>
+    <string name="search_tag_rule_promo">Matched locally by promotional category or keyword rules.</string>
+
+    <!-- Rules, Per-App Suppression, & Android Limits (F-07, F-19..F-21) -->
+    <string name="settings_rules_how_hiding_works">How hiding works</string>
+    <string name="settings_rules_how_hiding_works_desc">Rule precedence and what Android does not allow apps to cancel</string>
+    <string name="snackbar_rule_group_chats_on">Future group chat notifications will be hidden from the shade.</string>
+    <string name="snackbar_rule_group_chats_off">Future group chat notifications will appear in the shade.</string>
+    <string name="snackbar_rule_promos_on">Future promotional notifications will be hidden from the shade.</string>
+    <string name="snackbar_rule_promos_off">Future promotional notifications will appear in the shade.</string>
+    <string name="snackbar_rule_content_on">Future content notifications will be hidden from the shade.</string>
+    <string name="snackbar_rule_content_off">Future content notifications will appear in the shade.</string>
+
+    <string name="app_rules_title">App Management</string>
+    <string name="app_rules_subtitle">Manage how each app\'s notifications are handled.</string>
+    <string name="app_rules_stat_bypass">Bypass suppression</string>
+    <string name="app_rules_stat_suppressed">Suppressed</string>
+    <string name="app_rules_tab_all">All apps</string>
+    <string name="app_rules_tab_allowed">Allowed</string>
+    <string name="app_rules_tab_suppressed">Suppressed</string>
+    <string name="app_rules_section_your_apps">Your apps</string>
+    <string name="app_rules_search_cd">Search apps</string>
+    <string name="app_rules_search_placeholder">Search installed apps</string>
+    <string name="app_rules_explainer_allowed">These apps can post notifications in your status bar as usual. Changes apply only to future notifications.</string>
+    <string name="app_rules_explainer_suppressed">Notifications from these apps are removed from the status bar automatically and kept Active in NotiCue. Changes apply only to future notifications.</string>
+    <string name="app_rules_state_allowed">Bypasses suppression</string>
+    <string name="app_rules_state_suppressed">Notifications suppressed</string>
+    <string name="app_rules_app_settings_link">App settings</string>
+    <string name="app_rules_bulk_menu_cd">Bulk actions</string>
+    <string name="app_rules_bulk_suppress_all_count">Suppress all (%1$d)</string>
+    <string name="app_rules_bulk_allow_all_count">Allow all (%1$d)</string>
+    <string name="app_rules_switch_cd">Bypass suppression for %1$s</string>
+    <string name="app_rules_empty_all_title">No installed apps found</string>
+    <string name="app_rules_empty_all_body">Launchable apps installed on this device will appear here automatically.</string>
+    <string name="app_rules_empty_allowed_title">No apps bypass suppression</string>
+    <string name="app_rules_empty_allowed_body">Switch on an app in the Suppressed tab to let its notifications appear in the status bar.</string>
+    <string name="app_rules_empty_suppressed_title">No apps are suppressed</string>
+    <string name="app_rules_empty_suppressed_body">Switch off an app in the Allowed tab to hide its future notifications from the status bar.</string>
+    <string name="app_rules_search_empty_title">No matching apps</string>
+    <string name="app_rules_search_empty_body">No apps matched \"%1$s\".</string>
+
+    <!-- App Detail (Per-App Preferences) -->
+    <string name="app_detail_subtitle">Notification preferences</string>
+    <string name="app_detail_section_noticue">NotiCue settings</string>
+    <string name="app_detail_bypass_title">Bypass suppression</string>
+    <string name="app_detail_bypass_desc">Deliver notifications immediately instead of suppressing them.</string>
+    <string name="app_detail_section_android">Android settings</string>
+    <string name="app_detail_system_notifications_title">System notifications</string>
+    <string name="app_detail_system_notifications_desc">Manage Android notification permissions and preferences.</string>
+    <string name="app_detail_categories_title">Notification categories</string>
+    <string name="app_detail_categories_desc">Configure available notification channels.</string>
+    <string name="app_detail_settings_unavailable">Could not open Android notification settings for %1$s on this device.</string>
+    <string name="app_rules_snackbar_suppressed">%1$s will be hidden from the shade</string>
+    <string name="app_rules_snackbar_allowed">%1$s is allowed in the shade</string>
+    <string name="app_rules_bulk_suppress_all">Suppress all</string>
+    <string name="app_rules_bulk_allow_all">Allow all</string>
+    <plurals name="app_rules_bulk_count_allowed">
+        <item quantity="one">%1$d allowed app</item>
+        <item quantity="other">%1$d allowed apps</item>
+    </plurals>
+    <plurals name="app_rules_bulk_count_suppressed">
+        <item quantity="one">%1$d suppressed app</item>
+        <item quantity="other">%1$d suppressed apps</item>
+    </plurals>
+    <plurals name="app_rules_bulk_confirm_suppress_title">
+        <item quantity="one">Suppress %1$d app?</item>
+        <item quantity="other">Suppress %1$d apps?</item>
+    </plurals>
+    <plurals name="app_rules_bulk_confirm_suppress_body">
+        <item quantity="one">Future notifications from this app will be hidden from the status bar and kept Active in NotiCue. You can undo right away or change individual apps anytime.</item>
+        <item quantity="other">Future notifications from these %1$d apps will be hidden from the status bar and kept Active in NotiCue. You can undo right away or change individual apps anytime.</item>
+    </plurals>
+    <plurals name="app_rules_bulk_confirm_allow_title">
+        <item quantity="one">Allow %1$d app?</item>
+        <item quantity="other">Allow %1$d apps?</item>
+    </plurals>
+    <plurals name="app_rules_bulk_confirm_allow_body">
+        <item quantity="one">Future notifications from this app will appear in your status bar again.</item>
+        <item quantity="other">Future notifications from these %1$d apps will appear in your status bar again.</item>
+    </plurals>
+    <plurals name="app_rules_snackbar_bulk_suppressed">
+        <item quantity="one">Suppressed %1$d app</item>
+        <item quantity="other">Suppressed %1$d apps</item>
+    </plurals>
+    <plurals name="app_rules_snackbar_bulk_allowed">
+        <item quantity="one">Allowed %1$d app</item>
+        <item quantity="other">Allowed %1$d apps</item>
+    </plurals>
+    <string name="app_rules_footer_note">Hiding removes a notification right after Android posts it, so a brief alert or sound may occur. Persistent notifications from blocked apps are snoozed for 24 hours; OS-protected system alerts (such as active calls) stay visible.</string>
+    <string name="app_rules_footer_learn_more">How hiding works</string>
+    <string name="app_rules_info_cd">About app rules and how hiding works</string>
+
+    <string name="suppression_limits_title">App rules &amp; how hiding works</string>
+    <string name="suppression_limits_section_tabs">Allowed &amp; suppressed apps</string>
+    <string name="suppression_limits_section_tabs_body">• Allowed apps post notifications in your status bar as usual.\n• Suppressed apps are removed from the status bar automatically and kept Active (marked Hidden) in NotiCue.\n• Changes apply to future notifications (plus active persistent alerts when the listener connects) and never alter past history.</string>
+    <string name="suppression_limits_section_precedence">Rule precedence</string>
+    <string name="suppression_limits_section_precedence_body">1. Per-app rule (Suppressed)\n2. Hide group chats\n3. Hide promotions\n4. Hide content</string>
+    <string name="suppression_limits_section_limits">Persistent alerts &amp; Android limits</string>
+    <string name="suppression_limits_section_limits_body">• Standard notifications are removed immediately with cancelNotification().\n• Persistent or ongoing notifications (FLAG_ONGOING_EVENT / FLAG_NO_CLEAR) from suppressed apps are snoozed for 24 hours and automatically re-snoozed without duplicate inbox entries.\n• OS-protected system alerts (such as active phone calls, VPN, or Device Admin notices) cannot be hidden while running and are noted in your history.\n• Suppression runs right after Android posts a notification, so a brief popup, sound, or vibration may still occur depending on the app\'s notification channel.</string>
+    <string name="suppression_limits_body">NotiCue uses Android\'s NotificationListenerService API to hide matching notifications from your status bar while keeping them Active and marked Hidden in your inbox.\n\nRule precedence:\n1. Per-app rule (Suppressed)\n2. Hide group chats\n3. Hide promotions\n4. Hide content\n\nPersistent &amp; ongoing notifications:\n• Standard notifications are removed immediately with cancelNotification().\n• Persistent or ongoing notifications (FLAG_ONGOING_EVENT / FLAG_NO_CLEAR) from suppressed apps are snoozed for 24 hours with snoozeNotification() and automatically re-snoozed without creating duplicate inbox entries.\n• OS-protected system alerts (such as active phone calls, VPN, or Device Admin notices) cannot be hidden by Android while running and are noted in your history.\n• Suppression runs right after a notification is posted, so a brief heads-up popup, sound, or vibration may still occur depending on the source app\'s notification channel.\n• Rule changes apply only to future notifications (plus currently active persistent notifications when the listener connects) and never retroactively alter past records.</string>
+    <string name="action_got_it">Got it</string>
+
+    <!-- Plain-language rule explanations shown in detail view (F-19 AC-19.5) -->
+    <string name="rule_explain_platform_promo">Promotional · Android promo category</string>
+    <string name="rule_explain_keyword_promo">Promotional · matched promo keyword</string>
+    <string name="rule_explain_group_chat_extra">Group chat · group conversation</string>
+    <string name="rule_explain_group_chat_senders">Group chat · multiple senders</string>
+    <string name="rule_explain_group_chat_summary">Group chat · grouped message thread</string>
+    <string name="rule_explain_otp">One-time code · code masked in lists</string>
+    <string name="rule_explain_payment">Payment · currency amount &amp; payment term</string>
+    <string name="rule_explain_content">Content · media or news app category</string>
+    <string name="debug_btn_payment">Payment debit</string>
+
+    <!-- App Lock & Lock Gate (F-36, PR-08) -->
+    <string name="settings_lock_on_desc">On · locks on launch and after 60 s in background</string>
+    <string name="settings_lock_off_desc">Off · require biometrics or device PIN to open</string>
+    <string name="settings_retention_summary_on">%1$d d · max %2$d</string>
+    <string name="settings_retention_summary_manual">Auto-delete off</string>
+
+    <string name="app_lock_title">App lock</string>
+    <string name="app_lock_info_cd">How app lock protects history</string>
+    <string name="export_info_cd">How backup encryption works</string>
+    <string name="app_lock_toggle_title">Lock NotiCue</string>
+    <string name="app_lock_toggle_desc">Require biometrics or your device screen lock to view notification history</string>
+    <string name="app_lock_status_biometric_compact">Biometrics &amp; device lock ready</string>
+    <string name="app_lock_status_credential_compact">No biometrics enrolled — using device PIN/pattern</string>
+    <string name="app_lock_status_biometric_title">Biometrics &amp; device lock ready</string>
+    <string name="app_lock_status_biometric_body">NotiCue will use Android\'s biometric prompt and fall back to your device PIN, pattern, or password.</string>
+    <string name="app_lock_status_credential_title">No biometrics enrolled — using device PIN/pattern</string>
+    <string name="app_lock_status_credential_body">This device has no enrolled fingerprint or face unlock, so NotiCue will protect access using your device PIN, pattern, or password.</string>
+    <string name="app_lock_status_none_title">Device screen lock required</string>
+    <string name="app_lock_status_none_body">Set a PIN, pattern, password, or biometric in Android Security settings before turning on App lock.</string>
+    <string name="app_lock_open_security_settings">Open security settings</string>
+    <string name="app_lock_security_unavailable">Could not open system security settings on this device.</string>
+    <string name="app_lock_behaviour_header">How app lock protects history</string>
+    <string name="app_lock_behaviour_timeout">Locks on cold start and after NotiCue stays in the background for 60 seconds.</string>
+    <string name="app_lock_behaviour_recents">Hides notification previews in the recent-apps switcher and blocks screenshots while App lock is enabled.</string>
+    <string name="app_lock_behaviour_encryption">Stored notification text remains encrypted with Android Keystore so background capture keeps working while your screen is locked; App lock protects history when someone else holds your unlocked phone.</string>
+    <string name="app_lock_test_now">Lock NotiCue now</string>
+    <string name="app_lock_prompt_enable_title">Turn on App lock</string>
+    <string name="app_lock_prompt_enable_subtitle">Verify your identity to enable App lock</string>
+    <string name="app_lock_prompt_disable_title">Turn off App lock</string>
+    <string name="app_lock_prompt_disable_subtitle">Verify your identity before turning off App lock</string>
+    <string name="app_lock_snackbar_enabled">App lock turned on</string>
+    <string name="app_lock_snackbar_disabled">App lock turned off</string>
+    <string name="app_lock_snackbar_cancelled">Authentication cancelled. App lock was not changed.</string>
+    <string name="app_lock_snackbar_failed">Authentication could not be completed. Try again.</string>
+
+    <string name="lock_gate_title">Locked</string>
+    <string name="lock_gate_subtitle">NotiCue is locked</string>
+    <string name="lock_gate_unlock">Unlock</string>
+    <string name="lock_gate_use_pin">Use device PIN</string>
+    <string name="lock_gate_prompt_title">Unlock NotiCue</string>
+    <string name="lock_gate_prompt_subtitle">Confirm your identity to view notification history</string>
+    <string name="lock_gate_error_cancelled">Unlock cancelled. Tap Unlock to try again.</string>
+    <string name="lock_gate_error_failed">Couldn\'t verify your identity. Try again or use your device PIN.</string>
+    <string name="lock_gate_no_credential">Your device no longer has a screen lock configured. Set a screen lock in Android Security settings to unlock.</string>
+
+    <!-- Storage & Retention (F-08, F-09) -->
+    <string name="retention_title">Storage &amp; retention</string>
+    <string name="retention_storage_header">Local storage</string>
+    <string name="retention_records_label">Stored notifications</string>
+    <string name="retention_db_size_label">Database size</string>
+    <string name="retention_loading_dash">—</string>
+
+    <string name="retention_automation_header">Automation</string>
+    <string name="retention_auto_dismiss_title">Auto-dismiss</string>
+    <plurals name="retention_auto_dismiss_desc">
+        <item quantity="one">Move active notifications to Dismissed after %1$d day</item>
+        <item quantity="other">Move active notifications to Dismissed after %1$d days</item>
+    </plurals>
+    <string name="retention_auto_dismiss_after_title">Auto-dismiss window</string>
+    <string name="retention_auto_delete_title">Auto-delete</string>
+    <string name="retention_auto_delete_desc">Run a daily sweep to permanently remove old notifications</string>
+    <string name="retention_frequency_title">Auto-delete frequency</string>
+    <string name="retention_frequency_desc">Delete notifications older than this window during daily sweeps</string>
+    <plurals name="retention_days_value">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <string name="retention_limit_title">Limit history size</string>
+    <string name="retention_limit_desc">Keep at most %1$d newest notifications on device</string>
+    <string name="retention_run_sweep_title">Run retention sweep now</string>
+    <string name="retention_run_sweep_desc">Apply auto-dismiss, auto-delete, and history size limits immediately</string>
+    <string name="retention_sweep_none">Retention sweep finished: nothing needed cleaning up.</string>
+    <string name="retention_sweep_result">Sweep finished: %1$d auto-dismissed, %2$d deleted.</string>
+
+    <string name="retention_delete_header">Delete history</string>
+    <string name="retention_delete_all_title">Delete all notifications</string>
+    <string name="retention_delete_all_desc">Permanently remove every captured notification</string>
+    <string name="retention_delete_older_title">Delete older than %1$d days</string>
+    <string name="retention_delete_older_desc">Remove notifications past your current retention window</string>
+    <string name="retention_delete_dismissed_title">Delete dismissed notifications</string>
+    <string name="retention_delete_dismissed_desc">Remove all notifications in the Dismissed tab</string>
+    <string name="retention_delete_hidden_title">Delete hidden notifications</string>
+    <string name="retention_delete_hidden_desc">Remove all notifications suppressed from the shade</string>
+    <string name="retention_delete_system_title">Delete system notifications</string>
+    <string name="retention_delete_system_desc">Remove alerts from Android System and System UI</string>
+    <string name="retention_delete_empty_reason">No matching notifications right now</string>
+    <plurals name="retention_delete_count_badge">
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+
+    <string name="retention_delete_by_group_header">Delete by app group</string>
+    <string name="retention_delete_by_group_subtitle">Remove notifications from one or more app groups</string>
+    <string name="retention_delete_by_group_empty">No app groups have stored notifications yet.</string>
+    <plurals name="retention_delete_by_group_button">
+        <item quantity="one">Delete %2$d notifications in %1$d group</item>
+        <item quantity="other">Delete %2$d notifications in %1$d groups</item>
+    </plurals>
+    <string name="retention_delete_by_group_button_none">Select groups to delete</string>
+
+    <plurals name="retention_confirm_title">
+        <item quantity="one">Delete %1$d notification?</item>
+        <item quantity="other">Delete %1$d notifications?</item>
+    </plurals>
+    <string name="retention_confirm_body_all">This permanently deletes all %1$d stored notifications and clears search results. This cannot be undone.</string>
+    <string name="retention_confirm_body_older">This permanently deletes %1$d notifications older than %2$d days. This cannot be undone.</string>
+    <string name="retention_confirm_body_dismissed">This permanently deletes %1$d dismissed notifications. This cannot be undone.</string>
+    <string name="retention_confirm_body_hidden">This permanently deletes %1$d hidden notifications. This cannot be undone.</string>
+    <string name="retention_confirm_body_system">This permanently deletes %1$d notifications from Android System and System UI. This cannot be undone.</string>
+    <string name="retention_confirm_body_groups">This permanently deletes %1$d notifications across %2$d selected groups. This cannot be undone.</string>
+    <plurals name="retention_deleted_snackbar">
+        <item quantity="one">Deleted %1$d notification</item>
+        <item quantity="other">Deleted %1$d notifications</item>
+    </plurals>
+
+    <!-- Delete Everything & Reset (F-10) -->
+    <string name="retention_reset_header">Reset app</string>
+    <string name="retention_reset_row_title">Delete everything &amp; reset</string>
+    <string name="retention_reset_row_desc">Erase database files, rules, settings, and encryption key</string>
+    <string name="delete_everything_title">Delete everything &amp; reset</string>
+    <string name="delete_everything_warning_title">This resets NotiCue to first-run state</string>
+    <string name="delete_everything_warning_body">Everything stored locally by NotiCue will be permanently erased from this device. There is no cloud copy and no undo.</string>
+    <string name="delete_everything_list_header">What will be permanently removed</string>
+    <string name="delete_everything_item_notifications">All stored notifications and encrypted message history</string>
+    <string name="delete_everything_item_rules">All app profiles and per-app suppression rules</string>
+    <string name="delete_everything_item_settings">All retention, rule, appearance, and app lock settings</string>
+    <string name="delete_everything_item_key">The local Android Keystore encryption key</string>
+    <string name="delete_everything_item_db">The SQLite database files on device storage</string>
+    <string name="delete_everything_checkbox">I understand this cannot be undone</string>
+    <string name="delete_everything_button">Delete everything and reset</string>
+    <string name="delete_everything_working">Erasing local data…</string>
+    <string name="delete_everything_error">Couldn\'t complete the full reset. Try again.</string>
+
+    <!-- Accessibility state descriptions (F-43) -->
+    <string name="a11y_state_on">On</string>
+    <string name="a11y_state_off">Off</string>
+    <string name="a11y_state_expanded">Expanded</string>
+    <string name="a11y_state_collapsed">Collapsed</string>
+    <string name="app_history_copy_package_cd">Copy package name %1$s</string>
+
+    <!-- App Groups (F-22, F-23) -->
+    <string name="groups_title">Groups</string>
+    <string name="groups_add_cd">Create group</string>
+    <string name="groups_all_name">All</string>
+    <string name="groups_all_desc">Every app implicitly belongs here. Cannot be edited or deleted.</string>
+    <plurals name="groups_member_count">
+        <item quantity="zero">No apps assigned</item>
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+    <plurals name="groups_notification_count">
+        <item quantity="zero">No notifications</item>
+        <item quantity="one">%1$d notification</item>
+        <item quantity="other">%1$d notifications</item>
+    </plurals>
+    <string name="groups_feeds_badge">Feeds</string>
+    <string name="groups_seeded_badge">Category</string>
+    <string name="groups_action_delete_notifications">Delete notifications</string>
+    <string name="groups_action_edit_cd">Edit %1$s</string>
+    <string name="groups_action_delete_cd">Delete %1$s</string>
+    <string name="groups_action_delete_notifs_cd">Delete notifications in %1$s</string>
+    <string name="groups_only_all_title">Create your first custom group</string>
+    <string name="groups_only_all_body">Group apps together to filter your Inbox, delete notifications in bulk, or choose which apps appear in Feeds.</string>
+    <string name="groups_create_cta">New group</string>
+    <string name="groups_editor_new_title">New group</string>
+    <string name="groups_editor_edit_title">Edit group</string>
+    <string name="groups_editor_save">Save</string>
+    <string name="groups_editor_name_label">Group name</string>
+    <string name="groups_editor_name_placeholder">e.g. Work, Newsletters, Delivery</string>
+    <string name="groups_editor_error_empty">Enter a name for this group.</string>
+    <string name="groups_editor_error_reserved">\"All\" is reserved for the built-in group.</string>
+    <string name="groups_editor_error_duplicate">A group with that name already exists.</string>
+    <string name="groups_editor_feeds_toggle_title">Show in Feeds</string>
+    <string name="groups_editor_feeds_toggle_desc">Include notifications from apps in this group inside the Feeds reading tab</string>
+    <string name="groups_editor_apps_header">Member apps (%1$d selected)</string>
+    <string name="groups_editor_search_placeholder">Search apps by name or package</string>
+    <string name="groups_editor_section_history">Apps with history</string>
+    <string name="groups_editor_section_installed">Installed apps</string>
+    <string name="groups_editor_search_empty">No apps match \"%1$s\".</string>
+    <string name="groups_editor_no_apps">No apps found on this device yet.</string>
+    <string name="groups_discard_title">Discard changes?</string>
+    <string name="groups_discard_body">Your edits to this group have not been saved yet.</string>
+    <string name="groups_discard_confirm">Discard</string>
+    <string name="groups_discard_keep">Keep editing</string>
+    <string name="groups_delete_confirm_title">Delete \"%1$s\"?</string>
+    <string name="groups_delete_confirm_body">Only the group is removed. Its apps and stored notifications stay untouched.</string>
+    <string name="groups_delete_notifs_confirm_title">Delete notifications in \"%1$s\"?</string>
+    <plurals name="groups_delete_notifs_confirm_body">
+        <item quantity="one">This permanently removes %1$d notification from apps in \"%2$s\". The group itself stays intact. This cannot be undone.</item>
+        <item quantity="other">This permanently removes %1$d notifications from apps in \"%2$s\". The group itself stays intact. This cannot be undone.</item>
+    </plurals>
+    <string name="groups_snackbar_created">Group \"%1$s\" created</string>
+    <string name="groups_snackbar_updated">Group \"%1$s\" saved</string>
+    <string name="groups_snackbar_deleted">Group \"%1$s\" deleted</string>
+    <string name="groups_snackbar_save_failed">Couldn\'t save group. Try again.</string>
+
+    <!-- Feeds Destination (F-24) -->
+    <string name="feeds_view_list">List</string>
+    <string name="feeds_view_grid">Grid</string>
+    <string name="feeds_view_list_cd">Switch to list layout</string>
+    <string name="feeds_view_grid_cd">Switch to grid layout</string>
+    <string name="feeds_view_toggle_cd">Feed layout, currently %1$s</string>
+    <string name="feeds_empty_title">Your reading feed is quiet</string>
+    <string name="feeds_empty_body">Feeds gathers notifications from News, Audio, Video, and Images apps — plus any custom group you enable for Feeds in Groups.</string>
+    <string name="feeds_empty_dismissed_title">No dismissed feed items</string>
+    <string name="feeds_empty_dismissed_body">Content notifications you dismiss will appear here for easy catch-up.</string>
+    <string name="feeds_empty_chip_title">Nothing in %1$s yet</string>
+    <string name="feeds_empty_chip_body">No notifications from %1$s apps in this tab right now. You can add apps to this group in Groups.</string>
+    <string name="feeds_manage_groups_cta">Manage groups</string>
+    <string name="feeds_chip_with_count">%1$s (%2$d)</string>
+
+    <!-- Assistant, OTP Reveal/Copy, & Tag Results Panel (F-27..F-29) -->
+    <string name="assistant_title">Assistant</string>
+    <string name="assistant_section_controls">Code helpers</string>
+    <string name="assistant_master_title">Assistant</string>
+    <string name="assistant_master_desc">Summarise one-time codes, payments, and promotions locally on this device</string>
+    <string name="assistant_auto_copy_title">Copy codes automatically</string>
+    <string name="assistant_auto_copy_desc">Auto-copy detected OTPs to your clipboard</string>
+    <string name="assistant_auto_copy_disabled_desc">Turn on Assistant above to enable auto-copy</string>
+    <string name="assistant_info_cd">How local detection works</string>
+    <string name="assistant_explain_clipboard_title">Clipboard privacy</string>
+    <string name="assistant_explain_clipboard_body">When Copy codes automatically is enabled, only the numeric code is copied and marked sensitive on Android 13+. Other apps, keyboards, or system previews may still read clipboard contents while active.</string>
+    <string name="assistant_auto_copy_dialog_title">Copy one-time codes automatically?</string>
+    <string name="assistant_auto_copy_dialog_body">When a notification contains a one-time verification code, NotiCue will place the digits on your clipboard automatically.\n\nOther apps, keyboards, and the Android clipboard preview may be able to see clipboard contents. Only the digits are copied, and the clip is marked sensitive on Android 13 and newer. You can turn this off anytime.</string>
+    <string name="assistant_auto_copy_dialog_confirm">Turn on</string>
+    <string name="assistant_auto_copy_snackbar_on">Automatic code copying turned on</string>
+    <string name="assistant_auto_copy_snackbar_off">Automatic code copying turned off</string>
+    <string name="assistant_master_paused_note">Assistant is turned off. Automatic code copying is paused, while your local digest remains viewable below.</string>
+
+    <string name="assistant_last_24h">Last 24 hours</string>
+    <string name="assistant_last_24h_short">last 24 hours</string>
+    <string name="assistant_codes">One-time codes</string>
+    <string name="assistant_payments">Payments</string>
+    <string name="assistant_promos">Promotions</string>
+    <string name="assistant_copy">Copy code</string>
+    <string name="assistant_copy_latest">Copy latest</string>
+    <string name="assistant_copy_latest_cd">Copy latest one-time code to clipboard</string>
+    <string name="assistant_reveal">Show code</string>
+    <string name="assistant_hide">Hide code</string>
+    <string name="assistant_reveal_cd">Show one-time code</string>
+    <string name="assistant_hide_cd">Hide one-time code</string>
+    <string name="assistant_copy_cd">Copy one-time code digits</string>
+    <string name="assistant_code_hidden_cd">One-time code hidden</string>
+    <string name="assistant_code_label">One-time code</string>
+    <string name="assistant_code_copied_snackbar">One-time code copied to clipboard</string>
+    <string name="assistant_digest_empty_note">No tagged notifications in the last 24 hours. One-time codes, payments, and promotions will be summarised here automatically.</string>
+    <string name="assistant_digest_row_cd">%1$s, %2$d in the last 24 hours. Open list</string>
+    <string name="assistant_latest_otp_from">Latest code from %1$s</string>
+
+    <string name="assistant_explain_header">How local detection works</string>
+    <string name="assistant_explain_local_title">Rule-based and offline</string>
+    <string name="assistant_explain_local_body">NotiCue uses deterministic local patterns and Android notification metadata to recognise codes, payments, and promotions. No external model, server, or network access is ever used.</string>
+    <string name="assistant_explain_storage_title">Masked and encrypted at rest</string>
+    <string name="assistant_explain_storage_body">Detected one-time codes are encrypted in your local database, excluded from search queries, and masked in lists until you tap Show code. Leaving a screen hides the code again.</string>
+    <string name="assistant_explain_control_title">You stay in control</string>
+    <string name="assistant_explain_control_body">Automatic clipboard copying is off by default and never touches your clipboard unless you turn it on above.</string>
+
+    <string name="settings_assistant_status_off">Off</string>
+    <string name="settings_assistant_status_auto_copy">Auto-copy on</string>
+    <string name="settings_assistant_status_on">On</string>
+
+    <string name="tag_sheet_why_button">Why am I seeing this?</string>
+    <string name="tag_sheet_why_title">How %1$s are detected</string>
+    <string name="tag_sheet_why_otp">NotiCue looks for a 4 to 8 digit code alongside verification keywords (such as OTP, verification code, or passcode) using local rules on this device. Codes are stored encrypted, excluded from search, and masked until you tap Show code.</string>
+    <string name="tag_sheet_why_transaction">NotiCue looks for a currency amount paired with a payment or banking term (such as debited, credited, spent, or paid) using local rules on this device. Nothing is sent off your phone.</string>
+    <string name="tag_sheet_why_promo">NotiCue checks Android\'s promotional notification category first, then matches promotional keywords (such as sale, discount, or coupon) locally on this device.</string>
+    <string name="tag_sheet_empty_in_range">No %1$s found in the %2$s.</string>
+    <string name="tag_sheet_empty_tab">No matching items in this tab.</string>
+    <plurals name="tag_sheet_total_count">
+        <item quantity="zero">No items</item>
+        <item quantity="one">%1$d item</item>
+        <item quantity="other">%1$d items</item>
+    </plurals>
+    <string name="tag_sheet_dismiss_all_cd">Dismiss all %1$s</string>
+    <string name="tag_sheet_delete_all_cd">Delete all %1$s</string>
+    <string name="tag_sheet_delete_confirm_title">Delete %1$s?</string>
+    <plurals name="tag_sheet_delete_confirm_body">
+        <item quantity="one">This permanently removes %1$d notification shown in %2$s. This cannot be undone.</item>
+        <item quantity="other">This permanently removes %1$d notifications shown in %2$s. This cannot be undone.</item>
+    </plurals>
+
+    <!-- Insights (F-32, F-33) -->
+    <string name="insights_title">Insights</string>
+    <string name="insights_range_today">Today</string>
+    <string name="insights_range_7d">7 days</string>
+    <string name="insights_range_30d">30 days</string>
+    <string name="insights_range_today_full">Today</string>
+    <string name="insights_range_7d_full">Last 7 days</string>
+    <string name="insights_range_30d_full">Last 30 days</string>
+    <plurals name="insights_total_notifications">
+        <item quantity="zero">0 notifications</item>
+        <item quantity="one">%1$d notification</item>
+        <item quantity="other">%1$d notifications</item>
+    </plurals>
+    <plurals name="insights_notifications_noun">
+        <item quantity="one">notification</item>
+        <item quantity="other">notifications</item>
+    </plurals>
+    <plurals name="insights_hidden_times">
+        <item quantity="zero">Hidden 0 times</item>
+        <item quantity="one">Hidden %1$d time</item>
+        <item quantity="other">Hidden %1$d times</item>
+    </plurals>
+    <string name="insights_not_hidden">Not hidden</string>
+    <plurals name="insights_app_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+    <string name="insights_overview_cd">%1$s: %2$s, %3$s</string>
+    <string name="insights_top_apps_header">Top apps</string>
+    <string name="insights_chart_tap_hint">Tap an app to review its notifications in this range</string>
+    <string name="insights_other_label">Other</string>
+    <plurals name="insights_other_apps_title">
+        <item quantity="one">Other (%1$d app)</item>
+        <item quantity="other">Other (%1$d apps)</item>
+    </plurals>
+    <string name="insights_count_share">%1$d · %2$d%%</string>
+    <string name="insights_share_percent">%1$d%%</string>
+    <string name="insights_app_row_cd">%1$s: %2$d notifications, %3$d percent, %4$s</string>
+    <string name="insights_other_row_cd">%1$s: %2$d notifications, %3$d percent. Activate to show remaining apps</string>
+    <string name="insights_all_apps_header">All apps (%1$d)</string>
+    <string name="insights_empty_title">No notifications in this range.</string>
+    <string name="insights_empty_body">Try switching to a wider range above, or check back after new notifications arrive.</string>
+    <string name="insights_privacy_footnote">Counts and app names only. Notification text is never shown on this screen.</string>
+
+    <!-- Reminders (F-30, F-31) -->
+    <string name="action_ok">OK</string>
+    <string name="reminders_title">Reminders</string>
+    <string name="reminders_new_cd">New reminder</string>
+    <string name="reminders_delete_cd">Delete reminder</string>
+    <string name="reminders_channel_name">Reminders</string>
+    <string name="reminders_channel_desc">Local re-alert reminders scheduled by you in NotiCue.</string>
+    <string name="reminders_notification_fallback_body">Open NotiCue to review your saved reminder.</string>
+    <string name="reminders_notification_note_prefix">Note:</string>
+    <string name="reminders_empty_title">No reminders yet</string>
+    <string name="reminders_empty_body">Save an important notification and choose when to be reminded.</string>
+    <string name="reminders_section_upcoming">Upcoming (%1$d)</string>
+    <string name="reminders_section_earlier">Earlier (%1$d)</string>
+    <string name="reminders_state_upcoming">Upcoming</string>
+    <string name="reminders_state_completed">Completed</string>
+    <string name="reminders_state_overdue">Overdue</string>
+    <string name="reminders_state_cancelled">Cancelled</string>
+    <string name="reminders_day_today">Today</string>
+    <string name="reminders_day_tomorrow">Tomorrow</string>
+    <string name="reminders_day_yesterday">Yesterday</string>
+    <string name="reminders_row_cd">%1$s, %2$s, %3$s, linked to %4$s</string>
+    <string name="reminders_saved_notification_fallback">Saved notification</string>
+    <string name="reminders_source_deleted_label">Original notification removed</string>
+    <string name="reminders_source_deleted_note">Cancelled because the original notification was deleted.</string>
+    <string name="reminders_more_options_cd">More options for %1$s</string>
+    <string name="reminders_action_edit">Edit reminder</string>
+    <string name="reminders_permission_banner_title">Notifications are turned off for NotiCue</string>
+    <string name="reminders_permission_banner_body">Reminders cannot alert you while notifications are blocked. Allow notifications so scheduled alerts arrive on time.</string>
+    <string name="reminders_permission_sheet_title">Allow notifications so this reminder can alert you</string>
+    <string name="reminders_permission_sheet_body">You can still save this reminder now, but without notification permission it will be marked Overdue when due.</string>
+    <string name="reminders_permission_allow_action">Allow notifications</string>
+    <string name="reminders_permission_denied_snackbar">Notification permission is still off. You can enable it in system settings anytime.</string>
+    <string name="reminders_editor_new_title">New reminder</string>
+    <string name="reminders_editor_edit_title">Edit reminder</string>
+    <string name="reminders_source_section_label">Notification to re-alert</string>
+    <string name="reminders_source_none_available">No saved notifications yet. Capture at least one notification first so NotiCue has something to remind you about.</string>
+    <string name="reminders_source_pick_prompt">Choose a saved notification</string>
+    <string name="reminders_source_change">Change</string>
+    <string name="reminders_source_picker_title">Pick a saved notification</string>
+    <string name="reminders_source_search_placeholder">Search saved notifications</string>
+    <string name="reminders_source_search_empty">No saved notifications match your search.</string>
+    <string name="reminders_field_title">Reminder title</string>
+    <string name="reminders_field_title_placeholder">e.g. Follow up on delivery</string>
+    <string name="reminders_field_note">Note (optional)</string>
+    <string name="reminders_field_note_placeholder">Add context to show when this reminder fires</string>
+    <string name="reminders_quick_2m">+2 min</string>
+    <string name="reminders_quick_15m">+15 min</string>
+    <string name="reminders_quick_1h">+1 hour</string>
+    <string name="reminders_quick_tomorrow_morning">Tomorrow 9 AM</string>
+    <string name="reminders_date_label">Date</string>
+    <string name="reminders_time_label">Time</string>
+    <string name="reminders_time_picker_title">Choose time</string>
+    <string name="reminders_inexact_window_note">Reminders are delivered locally on your device around the chosen time.</string>
+    <string name="reminders_save_new">Save reminder</string>
+    <string name="reminders_save_changes">Save changes</string>
+    <string name="reminders_error_missing_source">Choose a saved notification to re-alert.</string>
+    <string name="reminders_error_empty_title">Enter a title for this reminder.</string>
+    <string name="reminders_error_past_time">Choose a future date and time.</string>
+    <string name="reminders_snackbar_scheduled">Reminder set for %1$s</string>
+    <string name="reminders_snackbar_deleted">Reminder deleted</string>
+    <string name="reminders_snackbar_save_failed">Couldn\'t save reminder. Try again.</string>
+    <string name="reminders_delete_confirm_title">Delete reminder?</string>
+    <string name="reminders_delete_confirm_body">\"%1$s\" will be cancelled and removed from your list.</string>
+
+    <!-- Periodic Summary Reminders -->
+    <string name="digest_channel_name">Periodic summary reminders</string>
+    <string name="digest_channel_desc">Periodic summaries of suppressed notifications waiting in NotiCue.</string>
+    <string name="digest_notification_title">Suppressed notifications summary</string>
+    <plurals name="digest_notification_headline">
+        <item quantity="one">You have %1$d suppressed notification waiting to be reviewed</item>
+        <item quantity="other">You have %1$d suppressed notifications waiting to be reviewed</item>
+    </plurals>
+    <string name="digest_notification_apps_prefix">Top apps:</string>
+    <string name="digest_notification_more_apps">+%1$d more</string>
+
+    <string name="digest_overview_title">Periodic summary</string>
+    <string name="digest_settings_title">Periodic summary</string>
+    <string name="digest_master_toggle_title">Enable periodic summary</string>
+    <string name="digest_master_toggle_desc">Check on a schedule and notify you when suppressed items are waiting</string>
+    <string name="digest_toggle_cd">Enable periodic summary</string>
+    <string name="digest_paused_status">Paused</string>
+    <string name="digest_paused_settings_hint">Periodic summary is paused. Turn it on above to configure your schedule.</string>
+    <string name="digest_configure_label">Configure</string>
+    <plurals name="digest_waiting_label">
+        <item quantity="one">Notification waiting</item>
+        <item quantity="other">Notifications waiting</item>
+    </plurals>
+    <string name="digest_waiting_none">No suppressed notifications waiting</string>
+    <string name="digest_only_when_waiting_short">Only sends when notifications are waiting.</string>
+    <string name="digest_only_when_waiting_long">A summary is only sent if suppressed notifications are waiting.</string>
+    <string name="digest_overview_schedule_line">%1$s · Next check: %2$s</string>
+    <string name="digest_overview_card_cd">Periodic summary, %1$s. Open settings</string>
+
+    <string name="digest_frequency_section_title">Summary frequency</string>
+    <string name="digest_freq_1h">Every 1 hour</string>
+    <string name="digest_freq_6h">Every 6 hours</string>
+    <string name="digest_freq_daily">Daily</string>
+    <string name="digest_freq_weekly">Weekly</string>
+    <string name="digest_freq_custom">Custom</string>
+    <string name="digest_freq_daily_summary">Daily at %1$s</string>
+    <string name="digest_freq_weekly_summary">Weekly (%1$s, %2$s)</string>
+    <string name="digest_freq_custom_summary">Every %1$s</string>
+    <string name="digest_weekly_day_label">Day of week</string>
+    <string name="digest_time_of_day_label">Summary time</string>
+    <string name="digest_time_picker_title">Choose summary time</string>
+
+    <string name="digest_custom_days">Days</string>
+    <string name="digest_custom_hours">Hours</string>
+    <string name="digest_custom_minutes">Minutes</string>
+    <string name="digest_custom_repeats_preview">Repeats every %1$s</string>
+    <string name="digest_custom_error_min">Minimum interval is 15 minutes</string>
+    <string name="digest_custom_error_max">Maximum interval is 30 days</string>
+
+    <string name="digest_start_datetime_label">Start date &amp; time (optional)</string>
+    <string name="digest_start_datetime_unset">Starts on next scheduled interval</string>
+    <string name="digest_start_datetime_clear">Clear</string>
+    <string name="digest_start_datetime_clear_cd">Clear start date and time</string>
+
+    <string name="digest_summary_message_label">Summary message (optional)</string>
+    <string name="digest_summary_message_placeholder">e.g. Review muted updates before dinner</string>
+    <string name="digest_summary_message_clear_cd">Clear summary message</string>
+
+    <string name="digest_next_check_preview">Next scheduled check: %1$s</string>
+    <string name="digest_save_schedule_action">Save schedule</string>
+    <string name="digest_send_now_action">Send summary now</string>
+
+    <string name="digest_snackbar_enabled">Periodic summary turned on</string>
+    <string name="digest_snackbar_disabled">Periodic summary paused</string>
+    <string name="digest_snackbar_schedule_updated">Schedule saved</string>
+    <string name="digest_snackbar_note_saved">Summary message saved</string>
+    <plurals name="digest_snackbar_test_sent">
+        <item quantity="one">Summary sent for %1$d waiting notification</item>
+        <item quantity="other">Summary sent for %1$d waiting notifications</item>
+    </plurals>
+    <string name="digest_snackbar_test_skipped_empty">No suppressed notifications waiting — nothing to send right now.</string>
+    <string name="digest_snackbar_test_permission_denied">Allow notifications first to send a summary.</string>
+
+    <string name="reminders_individual_section_header">Individual reminders</string>
+    <string name="reminders_active_count_zero">0</string>
+    <plurals name="reminders_active_count">
+        <item quantity="one">%1$d active</item>
+        <item quantity="other">%1$d active</item>
+    </plurals>
+
+    <!-- Encrypted Export & Restore (F-37) -->
+    <string name="export_section_backup">Encrypted backup</string>
+    <string name="export_section_restore">Restore</string>
+    <string name="export_section_security">How encryption works</string>
+    <string name="export_include_notifications_title">Include notifications</string>
+    <string name="export_include_notifications_off_desc">Settings, app rules, and groups only. Notification records and reminders are excluded.</string>
+    <string name="export_include_notifications_on_desc">Includes saved notification records, reminders, settings, app rules, and groups.</string>
+    <string name="export_last_export_label">Last export</string>
+    <string name="export_last_export_never">Never</string>
+    <string name="export_file_size_label">File size</string>
+    <string name="export_file_size_none">—</string>
+    <string name="export_save_action">Save encrypted copy</string>
+    <string name="export_restore_action">Restore from file</string>
+    <string name="export_restore_desc">Choose a previously saved .ncbak file to unlock and restore</string>
+
+    <string name="export_dialog_create_title">Create backup passphrase</string>
+    <string name="export_dialog_passphrase_hint">At least 8 characters. You\'ll need it to restore.</string>
+    <string name="export_field_passphrase">Passphrase</string>
+    <string name="export_field_confirm_passphrase">Confirm passphrase</string>
+    <string name="export_passphrase_min_chars">Minimum 8 characters</string>
+    <string name="export_strength_too_short">Too short (minimum 8 characters)</string>
+    <string name="export_strength_fair">Strength: Fair</string>
+    <string name="export_strength_good">Strength: Good</string>
+    <string name="export_strength_strong">Strength: Strong</string>
+    <string name="export_error_passphrase_mismatch">Passphrases do not match.</string>
+    <string name="export_dialog_choose_location">Choose location</string>
+    <string name="export_show_passphrase_cd">Show passphrase</string>
+    <string name="export_hide_passphrase_cd">Hide passphrase</string>
+    <string name="export_show_confirm_passphrase_cd">Show confirmation passphrase</string>
+    <string name="export_hide_confirm_passphrase_cd">Hide confirmation passphrase</string>
+
+    <string name="export_dialog_unlock_title">Unlock backup</string>
+    <string name="export_dialog_unlock_body">Enter the passphrase you used when saving this encrypted copy.</string>
+    <string name="export_dialog_unlock_action">Unlock</string>
+    <string name="export_error_wrong_passphrase">Wrong passphrase or the file was modified. Try again.</string>
+
+    <string name="export_confirm_title">Restore this backup?</string>
+    <string name="export_confirm_exported_at">Saved %1$s</string>
+    <string name="export_confirm_restore_action">Restore now</string>
+    <string name="export_confirm_warning_full">Importing replaces your current settings, app rules, groups, saved notifications, and reminders. App lock stays unchanged on this device.</string>
+    <string name="export_confirm_warning_settings_only">Importing replaces your current settings, app rules, and groups. Your existing notifications, reminders, and App lock stay untouched.</string>
+
+    <string name="export_category_notifications">Notifications</string>
+    <string name="export_category_reminders">Reminders</string>
+    <string name="export_category_groups">Groups</string>
+    <string name="export_category_app_rules">App rules</string>
+    <string name="export_category_settings">Settings</string>
+    <string name="export_category_settings_included">Included</string>
+    <string name="export_category_not_included_kept">Not included (existing kept)</string>
+
+    <plurals name="export_count_notifications">
+        <item quantity="one">%1$d notification</item>
+        <item quantity="other">%1$d notifications</item>
+    </plurals>
+    <plurals name="export_count_reminders">
+        <item quantity="one">%1$d reminder</item>
+        <item quantity="other">%1$d reminders</item>
+    </plurals>
+    <plurals name="export_count_groups">
+        <item quantity="one">%1$d group</item>
+        <item quantity="other">%1$d groups</item>
+    </plurals>
+    <plurals name="export_count_app_rules">
+        <item quantity="one">%1$d app rule</item>
+        <item quantity="other">%1$d app rules</item>
+    </plurals>
+
+    <string name="export_work_encrypting">Encrypting backup…</string>
+    <string name="export_work_writing">Saving encrypted file…</string>
+    <string name="export_work_inspecting">Checking backup file…</string>
+    <string name="export_work_decrypting">Unlocking backup…</string>
+    <string name="export_work_restoring">Restoring your data…</string>
+
+    <string name="export_snackbar_saved">Encrypted backup saved (%1$s)</string>
+    <string name="export_snackbar_saved_path">Saved to %1$s (%2$s)</string>
+    <string name="export_snackbar_restored">Backup restored</string>
+    <string name="export_restore_summary_title">Restore complete</string>
+    <string name="export_restore_summary_full">Restored %1$s, %2$s, %3$s, %4$s, and settings.</string>
+    <string name="export_restore_summary_settings_only">Restored %1$s, %2$s, and settings. Existing notifications and reminders were kept.</string>
+    <string name="export_dismiss_banner_cd">Dismiss message</string>
+
+    <string name="export_fallback_saved_title">Encrypted backup saved</string>
+    <string name="export_fallback_saved_body">This device doesn\'t expose a system file picker, so NotiCue saved your encrypted backup directly using Scoped Storage (no storage permission required):</string>
+    <string name="export_fallback_picker_title">Choose a saved backup</string>
+    <string name="export_fallback_picker_body">This device doesn\'t expose a system file picker. Pick a backup saved in Downloads or app storage:</string>
+    <string name="export_fallback_picker_empty">No .ncbak backup files found in Downloads or app storage yet. Save an encrypted copy first.</string>
+
+    <string name="export_error_unsupported_version_title">Unsupported backup version</string>
+    <string name="export_error_unsupported_version_body">This file uses backup format version %1$d, which is newer than what this app supports (version %2$d). Update NotiCue to restore it. No local data was changed.</string>
+    <string name="export_error_invalid_file_title">Not a valid NotiCue backup</string>
+    <string name="export_error_invalid_file_body">The selected file isn\'t a recognized encrypted backup. Choose a .ncbak file created by NotiCue.</string>
+    <string name="export_error_file_too_large_title">Backup file is too large</string>
+    <string name="export_error_file_too_large_body">This file exceeds the 32 MB safety limit for local backups. No local data was changed.</string>
+    <string name="export_error_read_failed_title">Couldn\'t read file</string>
+    <string name="export_error_read_failed_body">Android couldn\'t open the selected file. Try picking it again.</string>
+    <string name="export_error_encryption_failed_title">Couldn\'t encrypt backup</string>
+    <string name="export_error_encryption_failed_body">Something went wrong while preparing your encrypted copy. Try again.</string>
+    <string name="export_error_write_failed_title">Couldn\'t save file</string>
+    <string name="export_error_write_failed_body">NotiCue couldn\'t write to the chosen location. Check available storage and try again.</string>
+    <string name="export_error_invalid_schema_title">Backup data is damaged</string>
+    <string name="export_error_invalid_schema_body">The file unlocked, but its contents couldn\'t be verified. No local data was changed.</string>
+    <string name="export_error_db_write_failed_title">Couldn\'t apply restore</string>
+    <string name="export_error_db_write_failed_body">Writing the restored backup failed, so your existing data was left untouched.</string>
+    <string name="export_error_picker_unavailable_title">System file picker unavailable</string>
+    <string name="export_error_picker_unavailable_body">Android couldn\'t open a document picker on this device. Make sure the built-in Files app is enabled and try again.</string>
+
+    <string name="export_privacy_card_title">Passphrase-encrypted on this device</string>
+    <string name="export_privacy_card_body">Your backup is encrypted locally using AES-256-GCM with a key derived from your passphrase. NotiCue uses Android\'s Scoped Storage (system file picker, or Downloads fallback if unavailable)—never requesting broad storage permissions, never uploading anything, and never exporting your Keystore keys. Keep your passphrase safe — if you lose it, the backup file cannot be recovered.</string>
+
+    <!-- Apps Directory (F-34) -->
+    <plurals name="apps_total_count">
+        <item quantity="one">%1$d app</item>
+        <item quantity="other">%1$d apps</item>
+    </plurals>
+    <string name="apps_filtered_count">%1$d of %2$d apps</string>
+    <string name="apps_copy_hint">Long-press a row to copy its package name</string>
+    <string name="apps_search_cd">Search apps</string>
+    <string name="apps_search_placeholder">Filter by app or package name</string>
+    <string name="apps_empty_title">No apps yet</string>
+    <string name="apps_empty_body">Notifications from apps will appear here once NotiCue captures them.</string>
+    <string name="apps_empty_body_no_access">Notifications from apps will appear here. Grant Notification access so NotiCue can capture incoming notifications.</string>
+    <string name="apps_empty_access_action">Open notification access</string>
+    <string name="apps_search_empty_title">No matching apps</string>
+    <string name="apps_search_empty_body">No apps with history match \"%1$s\".</string>
+    <string name="apps_search_clear_action">Clear search</string>
+    <string name="apps_copy_package_action">Copy package name</string>
+    <string name="apps_snackbar_copied_package">Copied %1$s</string>
+    <string name="apps_open_settings_cd">Open %1$s\'s notification settings</string>
+    <string name="apps_open_settings_failed">Couldn\'t open notification settings for %1$s</string>
+    <plurals name="apps_row_count_cd">
+        <item quantity="one">%1$d notification</item>
+        <item quantity="other">%1$d notifications</item>
+    </plurals>
+    <string name="apps_row_cd">%1$s, %2$s, %3$s</string>
+</resources>

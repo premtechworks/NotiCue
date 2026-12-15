@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SPEC.md §5 / F-41 / PR-01:
+  - Strictly NO android.permission.INTERNET or ACCESS_NETWORK_STATE.
+  - Strictly NO QUERY_ALL_PACKAGES.
+  - android:allowBackup="false" (PR-03 / DESIGN.md §9).
+  - android:enableOnBackInvokedCallback="true" (F-40 predictive back).
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- SPEC.md §5.1: Runtime permission on API 33+ for posting test/reminder notifications. Never requested at first launch. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- SPEC.md §5.1 / F-36: Normal permissions for optional biometric/device-PIN app lock. -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+    <uses-permission
+        android:name="android.permission.USE_FINGERPRINT"
+        android:maxSdkVersion="27" />
+
+    <!-- SPEC.md §5.2 / PR-13: Narrow launcher-app visibility query for Android 11+ (never QUERY_ALL_PACKAGES). -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".NotiCueApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:enableOnBackInvokedCallback="true"
+        android:fullBackupContent="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NotiCue">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- SPEC.md F-01 / §5.1 / DESIGN.md §9: Only exported service, guarded by system signature permission. -->
+        <service
+            android:name=".service.NotiCueListenerService"
+            android:exported="true"
+            android:label="@string/listener_service_label"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+
+    </application>
+
+</manifest>

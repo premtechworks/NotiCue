@@ -1,0 +1,8 @@
+{
+  "name": "NotiCue",
+  "description": "An open-source, privacy-first, on-device Android notification manager built with Kotlin, Jetpack Compose, and Material 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

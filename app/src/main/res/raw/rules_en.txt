@@ -1,0 +1,77 @@
+# NotiCue deterministic local rule keywords (English)
+# Covers SPEC.md F-19, DESIGN.md §7.3.
+# One phrase or word per line. Lines starting with '#' are comments.
+# Matching is case-insensitive and word-boundary aware on title + first 512 chars of body.
+
+[PROMOTIONAL]
+sale
+flash sale
+discount
+promo code
+coupon
+voucher
+limited time
+limited-time
+special offer
+exclusive offer
+free shipping
+deal of the day
+clearance
+cashback
+cash back
+save up to
+percent off
+% off
+buy one get one
+bogo
+black friday
+cyber monday
+unsubscribe
+shop now
+order now
+claim your reward
+bonus points
+
+[OTP]
+otp
+one-time
+one time
+verification code
+verify your
+security code
+passcode
+login code
+sign-in code
+sign in code
+auth code
+authentication code
+2fa
+two-factor
+confirm your identity
+confirmation code
+do not share this code
+
+[TRANSACTION]
+debited
+credited
+charged
+spent
+paid
+payment
+purchase
+transaction
+withdrawn
+withdrawal
+deposited
+deposit
+refund
+refunded
+transferred
+transfer
+invoice
+receipt
+bank alert
+card ending
+upi
+autopay
+subscription renewed
